@@ -1,0 +1,1 @@
+Este projeto contém um exemplo simples de um programa escrito em linguagem C, que imprime a mensagem "Hello, World!" na tela. É frequentemente utilizado como o primeiro programa por quem está começando a aprender C, servindo para apresentar a estrutura básica de um código na linguagem.
